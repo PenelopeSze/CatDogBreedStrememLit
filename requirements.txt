@@ -1,0 +1,10 @@
+# txt file to specify all the open source library needed in the project
+
+streamlit>=1.40.1 # create web application, >= allows for the version and any bigger
+fastai==2.7.19
+torch>=2.2.0, <=2.6.0
+torchvision>=0.17.0,<0.21.0
+pillow>=10.0.0
+numpy<2.0.0
+
+
